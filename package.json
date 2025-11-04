@@ -1,0 +1,16 @@
+{
+  "name": "student-management-system",
+  "version": "1.0.0",
+  "description": "Student Management System - Full Stack Application",
+  "scripts": {
+    "install": "cd backend && npm install",
+    "start": "cd backend && npm start",
+    "init-db": "cd backend && npm run init-db"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": ["student", "management", "education"],
+  "author": "",
+  "license": "ISC"
+}
