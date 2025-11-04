@@ -1,0 +1,30 @@
+=====================================================
+  DEPLOY YOUR APP TO RAILWAY - 5 SIMPLE STEPS
+=====================================================
+
+✅ Your app is now configured for Railway cloud deployment!
+
+STEP 1: Sign up at https://railway.app (FREE)
+
+STEP 2: Click "New Project" → "Provision MySQL"
+
+STEP 3: Click "New" → "GitHub Repo" → Connect this folder
+
+STEP 4: In your app service:
+   - Variables → Reference → Select MySQL service
+   - Settings → Generate Domain
+
+STEP 5: Initialize database:
+   npm i -g @railway/cli
+   railway login
+   railway link
+   railway run node backend/init-db.js
+
+DONE! Your app is live at: https://yourapp.railway.app
+
+=====================================================
+
+ANYONE can now access your app by visiting that URL!
+No installation, no setup, just click and use!
+
+=====================================================
